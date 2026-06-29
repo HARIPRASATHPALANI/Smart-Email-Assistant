@@ -1,0 +1,36 @@
+.ai-reply-button{
+    background:#1a73e8;
+    color:#fff;
+    border:none;
+    border-radius:20px;
+    padding:8px 18px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:600;
+    margin-right:8px;
+    transition:.3s;
+}
+
+.ai-reply-button:hover{
+    background:#1558b0;
+}
+
+.tone-selector{
+    padding:8px 14px;
+    border-radius:20px;
+    border:1px solid #dadce0;
+    background:#fff;
+    font-size:14px;
+    outline:none;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+.tone-selector:hover{
+    border-color:#1a73e8;
+}
+
+.tone-selector:focus{
+    border-color:#1a73e8;
+    box-shadow:0 0 4px rgba(26,115,232,.4);
+}
